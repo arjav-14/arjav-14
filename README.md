@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 3rd-year CS student @ MIT WPU | Full-Stack Developer<br>🚀 Building production-grade apps using React, Next.js, Node.js, PostgreSQL & MongoDB<br>🤖 Experienced with AI integrations — Google Gemini API, LangChain, RAG pipelines<br>💼 Ex Django Developer Intern | Strong DSA foundations in C++ (LeetCode 1615)<br>📍 Jalna, India<br>📫 arjavbadjate1709@gmail.com<br>🐙 github.com/arjav-14<br>💼 linkedin.com/in/arjavbadjate
+🎓 4th-year CS student @ MIT WPU | Full-Stack Developer<br>🚀 Building production-grade apps using React, Next.js, Node.js, PostgreSQL & MongoDB<br>🤖 Experienced with AI integrations — Google Gemini API, LangChain, RAG pipelines<br>💼 Ex Django Developer Intern | Strong DSA foundations in C++ (LeetCode 1615)<br>📍 Jalna, India<br>📫 arjavbadjate1709@gmail.com<br>🐙 github.com/arjav-14<br>💼 linkedin.com/in/arjavbadjate
 
 
 # 💻 Tech Stack:
